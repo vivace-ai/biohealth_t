@@ -1,0 +1,6 @@
+numpy>=2.1
+pandas>=2.2
+matplotlib>=3.9
+jupyterlab>=4.0
+ipykernel>=6.29
+pytest>=8.0
