@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 # 수업 전체에서 쓰는 도구. biohealth 폴더의 가상환경(.venv)에 한 번에 설치한다
 numpy>=2.1
 pandas>=2.2
