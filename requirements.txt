@@ -1,0 +1,7 @@
+# 수업 전체에서 쓰는 도구. biohealth 폴더의 가상환경(.venv)에 한 번에 설치한다
+numpy>=2.1
+pandas>=2.2
+matplotlib>=3.9
+jupyterlab>=4.0
+ipykernel>=6.29
+pytest>=8.0        # 12월 23일 7교시 도전 문제에서 쓴다
