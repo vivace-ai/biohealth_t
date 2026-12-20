@@ -5,6 +5,7 @@
 .ipynb_checkpoints/
 __pycache__/
 .pytest_cache/
+result/
 
 # 운영체제가 만드는 파일
 .DS_Store
