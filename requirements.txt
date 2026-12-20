@@ -7,3 +7,5 @@ scikit-learn>=1.5  # 12월 22일부터 쓴다
 jupyterlab>=4.0
 ipykernel>=6.29
 pytest>=8.0        # 12월 24일 도전 문제에서 쓴다
+requests>=2.32     # 12월 29일부터 쓴다
+beautifulsoup4>=4.12  # 12월 29일부터 쓴다

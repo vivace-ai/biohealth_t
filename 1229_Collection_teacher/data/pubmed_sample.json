@@ -1,0 +1,671 @@
+{
+ "note": "수업용 가상 자료. 논문, 저자, 편수는 모두 지어낸 것이다",
+ "counts": {
+  "2019": 820,
+  "2020": 1010,
+  "2021": 1260,
+  "2022": 1390,
+  "2023": 1480,
+  "2024": 1650,
+  "2025": 1810
+ },
+ "search": {
+  "header": {
+   "type": "esearch",
+   "version": "0.3"
+  },
+  "esearchresult": {
+   "count": "9420",
+   "retmax": "20",
+   "retstart": "0",
+   "idlist": [
+    "90000001",
+    "90000002",
+    "90000003",
+    "90000004",
+    "90000005",
+    "90000006",
+    "90000007",
+    "90000008",
+    "90000009",
+    "90000010",
+    "90000011",
+    "90000012",
+    "90000013",
+    "90000014",
+    "90000015",
+    "90000016",
+    "90000017",
+    "90000018",
+    "90000019",
+    "90000020"
+   ]
+  }
+ },
+ "summary": {
+  "header": {
+   "type": "esummary",
+   "version": "0.3"
+  },
+  "result": {
+   "uids": [
+    "90000001",
+    "90000002",
+    "90000003",
+    "90000004",
+    "90000005",
+    "90000006",
+    "90000007",
+    "90000008",
+    "90000009",
+    "90000010",
+    "90000011",
+    "90000012",
+    "90000013",
+    "90000014",
+    "90000015",
+    "90000016",
+    "90000017",
+    "90000018",
+    "90000019",
+    "90000020"
+   ],
+   "90000001": {
+    "uid": "90000001",
+    "pubdate": "2025",
+    "source": "Practice Journal of Health A",
+    "fulljournalname": "Practice Journal of Health A",
+    "title": "Practice article 01 on blood pressure and mobile apps.",
+    "authors": [
+     {
+      "name": "Author A",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author B",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author C",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author D",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author E",
+      "authtype": "Author"
+     }
+    ],
+    "articleids": [
+     {
+      "idtype": "pubmed",
+      "value": "90000001"
+     }
+    ]
+   },
+   "90000002": {
+    "uid": "90000002",
+    "pubdate": "2025 Sep",
+    "source": "Practice Journal of Health A",
+    "fulljournalname": "Practice Journal of Health A",
+    "title": "Practice article 02 on blood pressure and mobile apps.",
+    "authors": [
+     {
+      "name": "Author B",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author C",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author D",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author E",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author F",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author G",
+      "authtype": "Author"
+     }
+    ],
+    "articleids": [
+     {
+      "idtype": "pubmed",
+      "value": "90000002"
+     }
+    ]
+   },
+   "90000003": {
+    "uid": "90000003",
+    "pubdate": "2025 Nov 14",
+    "source": "Practice Journal of Health D",
+    "fulljournalname": "Practice Journal of Health D",
+    "title": "Practice article 03 on blood pressure and mobile apps.",
+    "authors": [
+     {
+      "name": "Author C",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author D",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author E",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author F",
+      "authtype": "Author"
+     }
+    ],
+    "articleids": [
+     {
+      "idtype": "pubmed",
+      "value": "90000003"
+     }
+    ]
+   },
+   "90000004": {
+    "uid": "90000004",
+    "pubdate": "2025 Nov 14",
+    "source": "Practice Journal of Health C",
+    "fulljournalname": "Practice Journal of Health C",
+    "title": "Practice article 04 on blood pressure and mobile apps.",
+    "authors": [
+     {
+      "name": "Author D",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author E",
+      "authtype": "Author"
+     }
+    ],
+    "articleids": [
+     {
+      "idtype": "pubmed",
+      "value": "90000004"
+     }
+    ]
+   },
+   "90000005": {
+    "uid": "90000005",
+    "pubdate": "2025 Sep",
+    "source": "Practice Journal of Health C",
+    "fulljournalname": "Practice Journal of Health C",
+    "title": "Practice article 05 on blood pressure and mobile apps.",
+    "authors": [
+     {
+      "name": "Author E",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author F",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author G",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author H",
+      "authtype": "Author"
+     }
+    ],
+    "articleids": [
+     {
+      "idtype": "pubmed",
+      "value": "90000005"
+     }
+    ]
+   },
+   "90000006": {
+    "uid": "90000006",
+    "pubdate": "2025",
+    "source": "Practice Journal of Health C",
+    "fulljournalname": "Practice Journal of Health C",
+    "title": "Practice article 06 on blood pressure and mobile apps.",
+    "authors": [
+     {
+      "name": "Author F",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author G",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author H",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author I",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author J",
+      "authtype": "Author"
+     }
+    ],
+    "articleids": [
+     {
+      "idtype": "pubmed",
+      "value": "90000006"
+     }
+    ]
+   },
+   "90000007": {
+    "uid": "90000007",
+    "pubdate": "2025 Nov 14",
+    "source": "Practice Journal of Health B",
+    "fulljournalname": "Practice Journal of Health B",
+    "title": "Practice article 07 on blood pressure and mobile apps.",
+    "authors": [
+     {
+      "name": "Author G",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author H",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author I",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author J",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author K",
+      "authtype": "Author"
+     }
+    ],
+    "articleids": [
+     {
+      "idtype": "pubmed",
+      "value": "90000007"
+     }
+    ]
+   },
+   "90000008": {
+    "uid": "90000008",
+    "pubdate": "2025 Sep",
+    "source": "Practice Journal of Health A",
+    "fulljournalname": "Practice Journal of Health A",
+    "title": "Practice article 08 on blood pressure and mobile apps.",
+    "authors": [
+     {
+      "name": "Author H",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author I",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author J",
+      "authtype": "Author"
+     }
+    ],
+    "articleids": [
+     {
+      "idtype": "pubmed",
+      "value": "90000008"
+     }
+    ]
+   },
+   "90000009": {
+    "uid": "90000009",
+    "pubdate": "2025 Oct 2",
+    "source": "Practice Journal of Health A",
+    "fulljournalname": "Practice Journal of Health A",
+    "title": "Practice article 09 on blood pressure and mobile apps.",
+    "authors": [
+     {
+      "name": "Author I",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author J",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author K",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author L",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author M",
+      "authtype": "Author"
+     }
+    ],
+    "articleids": [
+     {
+      "idtype": "pubmed",
+      "value": "90000009"
+     }
+    ]
+   },
+   "90000010": {
+    "uid": "90000010",
+    "pubdate": "2025 Nov 14",
+    "source": "Practice Journal of Health B",
+    "fulljournalname": "Practice Journal of Health B",
+    "title": "Practice article 10 on blood pressure and mobile apps.",
+    "authors": [
+     {
+      "name": "Author J",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author K",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author L",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author M",
+      "authtype": "Author"
+     }
+    ],
+    "articleids": [
+     {
+      "idtype": "pubmed",
+      "value": "90000010"
+     }
+    ]
+   },
+   "90000011": {
+    "uid": "90000011",
+    "pubdate": "2025 Sep",
+    "source": "Practice Journal of Health A",
+    "fulljournalname": "Practice Journal of Health A",
+    "title": "Practice article 11 on blood pressure and mobile apps.",
+    "authors": [
+     {
+      "name": "Author K",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author L",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author M",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author N",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author O",
+      "authtype": "Author"
+     }
+    ],
+    "articleids": [
+     {
+      "idtype": "pubmed",
+      "value": "90000011"
+     }
+    ]
+   },
+   "90000012": {
+    "uid": "90000012",
+    "pubdate": "2025 Nov 14",
+    "source": "Practice Journal of Health B",
+    "fulljournalname": "Practice Journal of Health B",
+    "title": "Practice article 12 on blood pressure and mobile apps.",
+    "authors": [
+     {
+      "name": "Author L",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author M",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author N",
+      "authtype": "Author"
+     }
+    ],
+    "articleids": [
+     {
+      "idtype": "pubmed",
+      "value": "90000012"
+     }
+    ]
+   },
+   "90000013": {
+    "uid": "90000013",
+    "pubdate": "2025 Oct 2",
+    "source": "Practice Journal of Health A",
+    "fulljournalname": "Practice Journal of Health A",
+    "title": "Practice article 13 on blood pressure and mobile apps.",
+    "authors": [
+     {
+      "name": "Author M",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author N",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author O",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author P",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author Q",
+      "authtype": "Author"
+     }
+    ],
+    "articleids": [
+     {
+      "idtype": "pubmed",
+      "value": "90000013"
+     }
+    ]
+   },
+   "90000014": {
+    "uid": "90000014",
+    "pubdate": "2025 Sep",
+    "source": "Practice Journal of Health A",
+    "fulljournalname": "Practice Journal of Health A",
+    "title": "Practice article 14 on blood pressure and mobile apps.",
+    "authors": [
+     {
+      "name": "Author N",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author O",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author P",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author Q",
+      "authtype": "Author"
+     }
+    ],
+    "articleids": [
+     {
+      "idtype": "pubmed",
+      "value": "90000014"
+     }
+    ]
+   },
+   "90000015": {
+    "uid": "90000015",
+    "pubdate": "2025",
+    "source": "Practice Journal of Health B",
+    "fulljournalname": "Practice Journal of Health B",
+    "title": "Practice article 15 on blood pressure and mobile apps.",
+    "authors": [
+     {
+      "name": "Author O",
+      "authtype": "Author"
+     }
+    ],
+    "articleids": [
+     {
+      "idtype": "pubmed",
+      "value": "90000015"
+     }
+    ]
+   },
+   "90000016": {
+    "uid": "90000016",
+    "pubdate": "2025 Oct 2",
+    "source": "Practice Journal of Health D",
+    "fulljournalname": "Practice Journal of Health D",
+    "title": "Practice article 16 on blood pressure and mobile apps.",
+    "authors": [
+     {
+      "name": "Author P",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author Q",
+      "authtype": "Author"
+     }
+    ],
+    "articleids": [
+     {
+      "idtype": "pubmed",
+      "value": "90000016"
+     }
+    ]
+   },
+   "90000017": {
+    "uid": "90000017",
+    "pubdate": "2025 Oct 2",
+    "source": "Practice Journal of Health B",
+    "fulljournalname": "Practice Journal of Health B",
+    "title": "Practice article 17 on blood pressure and mobile apps.",
+    "authors": [
+     {
+      "name": "Author Q",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author R",
+      "authtype": "Author"
+     }
+    ],
+    "articleids": [
+     {
+      "idtype": "pubmed",
+      "value": "90000017"
+     }
+    ]
+   },
+   "90000018": {
+    "uid": "90000018",
+    "pubdate": "2025 Oct 2",
+    "source": "Practice Journal of Health B",
+    "fulljournalname": "Practice Journal of Health B",
+    "title": "Practice article 18 on blood pressure and mobile apps.",
+    "authors": [
+     {
+      "name": "Author R",
+      "authtype": "Author"
+     }
+    ],
+    "articleids": [
+     {
+      "idtype": "pubmed",
+      "value": "90000018"
+     }
+    ]
+   },
+   "90000019": {
+    "uid": "90000019",
+    "pubdate": "2025",
+    "source": "Practice Journal of Health A",
+    "fulljournalname": "Practice Journal of Health A",
+    "title": "Practice article 19 on blood pressure and mobile apps.",
+    "authors": [
+     {
+      "name": "Author S",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author T",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author U",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author V",
+      "authtype": "Author"
+     }
+    ],
+    "articleids": [
+     {
+      "idtype": "pubmed",
+      "value": "90000019"
+     }
+    ]
+   },
+   "90000020": {
+    "uid": "90000020",
+    "pubdate": "2025 Nov 14",
+    "source": "Practice Journal of Health C",
+    "fulljournalname": "Practice Journal of Health C",
+    "title": "Practice article 20 on blood pressure and mobile apps.",
+    "authors": [
+     {
+      "name": "Author T",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author U",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author V",
+      "authtype": "Author"
+     },
+     {
+      "name": "Author W",
+      "authtype": "Author"
+     }
+    ],
+    "articleids": [
+     {
+      "idtype": "pubmed",
+      "value": "90000020"
+     }
+    ]
+   }
+  }
+ }
+}

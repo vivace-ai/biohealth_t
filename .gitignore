@@ -7,6 +7,10 @@ __pycache__/
 .pytest_cache/
 result/
 
+# 인증키. 절대 올리지 않는다
+my_key.txt
+.env
+
 # 운영체제가 만드는 파일
 .DS_Store
 Thumbs.db

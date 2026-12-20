@@ -1,0 +1,146 @@
+{
+ "note": "수업용 가상 자료. 약과 회사의 이름은 모두 지어낸 것이다",
+ "header": {
+  "resultCode": "00",
+  "resultMsg": "NORMAL SERVICE."
+ },
+ "body": {
+  "pageNo": 1,
+  "totalCount": 12,
+  "numOfRows": 100,
+  "items": [
+   {
+    "entpName": "달빛제약",
+    "itemName": "달빛해열정",
+    "itemSeq": "900000001",
+    "efcyQesitm": "감기로 인한 열과 두통을 덜어 줍니다.",
+    "useMethodQesitm": "연습용 자료이므로 사용법을 싣지 않았습니다.",
+    "depositMethodQesitm": "습기와 빛을 피해 실온에서 보관합니다.",
+    "openDe": "2026-12-01 00:00:00",
+    "updateDe": "2026-12-01",
+    "itemImage": null
+   },
+   {
+    "entpName": "달빛제약",
+    "itemName": "달빛콧물시럽",
+    "itemSeq": "900000002",
+    "efcyQesitm": "콧물과 코막힘 같은 코감기 증상에 씁니다.",
+    "useMethodQesitm": "연습용 자료이므로 사용법을 싣지 않았습니다.",
+    "depositMethodQesitm": "습기와 빛을 피해 실온에서 보관합니다.",
+    "openDe": "2026-12-01 00:00:00",
+    "updateDe": "2026-12-01",
+    "itemImage": null
+   },
+   {
+    "entpName": "새봄제약",
+    "itemName": "새봄소화정",
+    "itemSeq": "900000003",
+    "efcyQesitm": "소화가 잘되지 않고 더부룩할 때 씁니다.",
+    "useMethodQesitm": "연습용 자료이므로 사용법을 싣지 않았습니다.",
+    "depositMethodQesitm": "습기와 빛을 피해 실온에서 보관합니다.",
+    "openDe": "2026-12-01 00:00:00",
+    "updateDe": "2026-12-01",
+    "itemImage": null
+   },
+   {
+    "entpName": "새봄제약",
+    "itemName": "새봄위편한정",
+    "itemSeq": "900000004",
+    "efcyQesitm": "속쓰림과 위의 불편함을 덜어 줍니다.",
+    "useMethodQesitm": "연습용 자료이므로 사용법을 싣지 않았습니다.",
+    "depositMethodQesitm": "습기와 빛을 피해 실온에서 보관합니다.",
+    "openDe": "2026-12-01 00:00:00",
+    "updateDe": "2026-12-01",
+    "itemImage": null
+   },
+   {
+    "entpName": "한결약품",
+    "itemName": "한결두통정",
+    "itemSeq": "900000005",
+    "efcyQesitm": "두통과 치통, 생리통을 덜어 줍니다.",
+    "useMethodQesitm": "연습용 자료이므로 사용법을 싣지 않았습니다.",
+    "depositMethodQesitm": "습기와 빛을 피해 실온에서 보관합니다.",
+    "openDe": "2026-12-01 00:00:00",
+    "updateDe": "2026-12-01",
+    "itemImage": null
+   },
+   {
+    "entpName": "한결약품",
+    "itemName": "한결파스",
+    "itemSeq": "900000006",
+    "efcyQesitm": "근육통과 관절의 통증에 붙입니다.",
+    "useMethodQesitm": "연습용 자료이므로 사용법을 싣지 않았습니다.",
+    "depositMethodQesitm": "습기와 빛을 피해 실온에서 보관합니다.",
+    "openDe": "2026-12-01 00:00:00",
+    "updateDe": "2026-12-01",
+    "itemImage": null
+   },
+   {
+    "entpName": "솔잎제약",
+    "itemName": "솔잎기침시럽",
+    "itemSeq": "900000007",
+    "efcyQesitm": "기침과 가래가 있을 때 씁니다.",
+    "useMethodQesitm": "연습용 자료이므로 사용법을 싣지 않았습니다.",
+    "depositMethodQesitm": "습기와 빛을 피해 실온에서 보관합니다.",
+    "openDe": "2026-12-01 00:00:00",
+    "updateDe": "2026-12-01",
+    "itemImage": null
+   },
+   {
+    "entpName": "솔잎제약",
+    "itemName": "솔잎종합감기정",
+    "itemSeq": "900000008",
+    "efcyQesitm": "감기의 여러 증상을 덜어 줍니다.",
+    "useMethodQesitm": "연습용 자료이므로 사용법을 싣지 않았습니다.",
+    "depositMethodQesitm": "습기와 빛을 피해 실온에서 보관합니다.",
+    "openDe": "2026-12-01 00:00:00",
+    "updateDe": "2026-12-01",
+    "itemImage": null
+   },
+   {
+    "entpName": "물결제약",
+    "itemName": "물결인공눈물",
+    "itemSeq": "900000009",
+    "efcyQesitm": "눈이 건조할 때 씁니다.",
+    "useMethodQesitm": "연습용 자료이므로 사용법을 싣지 않았습니다.",
+    "depositMethodQesitm": "습기와 빛을 피해 실온에서 보관합니다.",
+    "openDe": "2026-12-01 00:00:00",
+    "updateDe": "2026-12-01",
+    "itemImage": null
+   },
+   {
+    "entpName": "물결제약",
+    "itemName": "물결상처연고",
+    "itemSeq": "900000010",
+    "efcyQesitm": "가벼운 상처에 바릅니다.",
+    "useMethodQesitm": "연습용 자료이므로 사용법을 싣지 않았습니다.",
+    "depositMethodQesitm": "습기와 빛을 피해 실온에서 보관합니다.",
+    "openDe": "2026-12-01 00:00:00",
+    "updateDe": "2026-12-01",
+    "itemImage": null
+   },
+   {
+    "entpName": "달빛제약",
+    "itemName": "달빛비타민정",
+    "itemSeq": "900000011",
+    "efcyQesitm": "비타민이 부족할 때 보충합니다.",
+    "useMethodQesitm": "연습용 자료이므로 사용법을 싣지 않았습니다.",
+    "depositMethodQesitm": "습기와 빛을 피해 실온에서 보관합니다.",
+    "openDe": "2026-12-01 00:00:00",
+    "updateDe": "2026-12-01",
+    "itemImage": null
+   },
+   {
+    "entpName": "새봄제약",
+    "itemName": "새봄알레르기정",
+    "itemSeq": "900000012",
+    "efcyQesitm": "알레르기로 인한 재채기와 콧물에 씁니다.",
+    "useMethodQesitm": "연습용 자료이므로 사용법을 싣지 않았습니다.",
+    "depositMethodQesitm": "습기와 빛을 피해 실온에서 보관합니다.",
+    "openDe": "2026-12-01 00:00:00",
+    "updateDe": "2026-12-01",
+    "itemImage": null
+   }
+  ]
+ }
+}
