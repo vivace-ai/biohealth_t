@@ -3,6 +3,7 @@
 numpy>=2.1
 pandas>=2.2
 matplotlib>=3.9
+scikit-learn>=1.5  # 12월 22일부터 쓴다
 jupyterlab>=4.0
 ipykernel>=6.29
 pytest>=8.0        # 12월 23일 7교시 도전 문제에서 쓴다
